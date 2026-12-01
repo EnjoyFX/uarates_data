@@ -4,7 +4,7 @@
   "r030": 422,
   "name": "Ліванський фунт",
   "name_en": "Lebanese Pound",
-  "updated_at": "2026-11-27T22:42:40Z",
+  "updated_at": "2026-12-01T04:42:12Z",
   "rates": [
     {"date": "1998-04-07", "rate": 1.3349, "units": 1000, "rate_per_unit": 0.0013349},
     {"date": "1998-05-01", "rate": 1.34, "units": 1000, "rate_per_unit": 0.00134},
@@ -8388,6 +8388,7 @@
     {"date": "2026-11-27", "rate": 0.0503, "units": 100, "rate_per_unit": 0.000503},
     {"date": "2026-11-28", "rate": 0.0503, "units": 100, "rate_per_unit": 0.000503},
     {"date": "2026-11-29", "rate": 0.0503, "units": 100, "rate_per_unit": 0.000503},
-    {"date": "2026-11-30", "rate": 0.0502, "units": 100, "rate_per_unit": 0.000502}
+    {"date": "2026-11-30", "rate": 0.0502, "units": 100, "rate_per_unit": 0.000502},
+    {"date": "2026-12-01", "rate": 0.0503, "units": 100, "rate_per_unit": 0.000503}
   ]
 }
