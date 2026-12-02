@@ -4,7 +4,7 @@
   "r030": 788,
   "name": "Туніський динар",
   "name_en": "Tunisian Dinar",
-  "updated_at": "2026-12-01T04:42:12Z",
+  "updated_at": "2026-12-02T12:27:44Z",
   "rates": [
     {"date": "2016-11-01", "rate": 1135.8368, "units": 100, "rate_per_unit": 11.358368},
     {"date": "2016-11-02", "rate": 1135.8368, "units": 100, "rate_per_unit": 11.358368},
@@ -3688,6 +3688,7 @@
     {"date": "2026-11-28", "rate": 14.604, "units": 1, "rate_per_unit": 14.604},
     {"date": "2026-11-29", "rate": 14.604, "units": 1, "rate_per_unit": 14.604},
     {"date": "2026-11-30", "rate": 14.5494, "units": 1, "rate_per_unit": 14.5494},
-    {"date": "2026-12-01", "rate": 14.6072, "units": 1, "rate_per_unit": 14.6072}
+    {"date": "2026-12-01", "rate": 14.6072, "units": 1, "rate_per_unit": 14.6072},
+    {"date": "2026-12-02", "rate": 14.6485, "units": 1, "rate_per_unit": 14.6485}
   ]
 }

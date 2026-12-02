@@ -4,7 +4,7 @@
   "r030": 962,
   "name": "Платина",
   "name_en": "Platinum",
-  "updated_at": "2026-12-01T04:42:12Z",
+  "updated_at": "2026-12-02T12:27:44Z",
   "rates": [
     {"date": "1997-08-28", "rate": 751.28, "units": 1, "rate_per_unit": 751.28},
     {"date": "1997-08-29", "rate": 754.87, "units": 1, "rate_per_unit": 754.87},
@@ -9687,6 +9687,7 @@
     {"date": "2026-11-28", "rate": 58733.94, "units": 1, "rate_per_unit": 58733.94},
     {"date": "2026-11-29", "rate": 58733.94, "units": 1, "rate_per_unit": 58733.94},
     {"date": "2026-11-30", "rate": 61064.01, "units": 1, "rate_per_unit": 61064.01},
-    {"date": "2026-12-01", "rate": 60155.63, "units": 1, "rate_per_unit": 60155.63}
+    {"date": "2026-12-01", "rate": 60155.63, "units": 1, "rate_per_unit": 60155.63},
+    {"date": "2026-12-02", "rate": 60280.35, "units": 1, "rate_per_unit": 60280.35}
   ]
 }
