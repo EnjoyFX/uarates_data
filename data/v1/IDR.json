@@ -4,7 +4,7 @@
   "r030": 360,
   "name": "Рупія",
   "name_en": "Rupiah",
-  "updated_at": "2026-12-02T12:27:44Z",
+  "updated_at": "2026-12-02T14:38:41Z",
   "rates": [
     {"date": "2016-11-01", "rate": 19.5667, "units": 10000, "rate_per_unit": 0.00195667},
     {"date": "2016-11-02", "rate": 19.6082, "units": 10000, "rate_per_unit": 0.00196082},
@@ -3689,6 +3689,7 @@
     {"date": "2026-11-29", "rate": 2.4559, "units": 1000, "rate_per_unit": 0.0024559},
     {"date": "2026-11-30", "rate": 2.4549, "units": 1000, "rate_per_unit": 0.0024549},
     {"date": "2026-12-01", "rate": 2.4503, "units": 1000, "rate_per_unit": 0.0024503},
-    {"date": "2026-12-02", "rate": 2.4561, "units": 1000, "rate_per_unit": 0.0024561}
+    {"date": "2026-12-02", "rate": 2.4561, "units": 1000, "rate_per_unit": 0.0024561},
+    {"date": "2026-12-03", "rate": 2.4547, "units": 1000, "rate_per_unit": 0.0024547}
   ]
 }
