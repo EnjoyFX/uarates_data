@@ -4,7 +4,7 @@
   "r030": 398,
   "name": "Теньге",
   "name_en": "Tenge",
-  "updated_at": "2026-12-02T14:38:41Z",
+  "updated_at": "2026-12-03T16:35:08Z",
   "rates": [
     {"date": "1996-09-02", "rate": 2.58, "units": 100, "rate_per_unit": 0.0258},
     {"date": "1996-09-03", "rate": 2.57, "units": 100, "rate_per_unit": 0.0257},
@@ -11043,6 +11043,7 @@
     {"date": "2026-11-30", "rate": 9.8196, "units": 100, "rate_per_unit": 0.098196},
     {"date": "2026-12-01", "rate": 9.8651, "units": 100, "rate_per_unit": 0.098651},
     {"date": "2026-12-02", "rate": 9.9249, "units": 100, "rate_per_unit": 0.099249},
-    {"date": "2026-12-03", "rate": 9.9304, "units": 100, "rate_per_unit": 0.099304}
+    {"date": "2026-12-03", "rate": 9.9304, "units": 100, "rate_per_unit": 0.099304},
+    {"date": "2026-12-04", "rate": 9.9011, "units": 100, "rate_per_unit": 0.099011}
   ]
 }

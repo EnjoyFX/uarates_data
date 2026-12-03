@@ -4,7 +4,7 @@
   "r030": 752,
   "name": "Шведська крона",
   "name_en": "Swedish Krona",
-  "updated_at": "2026-12-02T14:38:41Z",
+  "updated_at": "2026-12-03T16:35:08Z",
   "rates": [
     {"date": "1996-09-02", "rate": 26.62, "units": 100, "rate_per_unit": 0.2662},
     {"date": "1996-09-03", "rate": 26.54, "units": 100, "rate_per_unit": 0.2654},
@@ -11043,6 +11043,7 @@
     {"date": "2026-11-30", "rate": 4.409, "units": 1, "rate_per_unit": 4.409},
     {"date": "2026-12-01", "rate": 4.376, "units": 1, "rate_per_unit": 4.376},
     {"date": "2026-12-02", "rate": 4.4027, "units": 1, "rate_per_unit": 4.4027},
-    {"date": "2026-12-03", "rate": 4.3859, "units": 1, "rate_per_unit": 4.3859}
+    {"date": "2026-12-03", "rate": 4.3859, "units": 1, "rate_per_unit": 4.3859},
+    {"date": "2026-12-04", "rate": 4.3722, "units": 1, "rate_per_unit": 4.3722}
   ]
 }
