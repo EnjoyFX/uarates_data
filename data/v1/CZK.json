@@ -4,7 +4,7 @@
   "r030": 203,
   "name": "Чеська крона",
   "name_en": "Czech Koruna",
-  "updated_at": "2026-12-03T16:35:08Z",
+  "updated_at": "2026-12-04T22:00:11Z",
   "rates": [
     {"date": "1996-09-02", "rate": 6.66, "units": 100, "rate_per_unit": 0.0666},
     {"date": "1996-09-03", "rate": 6.66, "units": 100, "rate_per_unit": 0.0666},
@@ -11044,6 +11044,9 @@
     {"date": "2026-12-01", "rate": 2.013, "units": 1, "rate_per_unit": 2.013},
     {"date": "2026-12-02", "rate": 2.0231, "units": 1, "rate_per_unit": 2.0231},
     {"date": "2026-12-03", "rate": 2.0184, "units": 1, "rate_per_unit": 2.0184},
-    {"date": "2026-12-04", "rate": 2.0157, "units": 1, "rate_per_unit": 2.0157}
+    {"date": "2026-12-04", "rate": 2.0157, "units": 1, "rate_per_unit": 2.0157},
+    {"date": "2026-12-05", "rate": 2.0157, "units": 1, "rate_per_unit": 2.0157},
+    {"date": "2026-12-06", "rate": 2.0157, "units": 1, "rate_per_unit": 2.0157},
+    {"date": "2026-12-07", "rate": 1.9981, "units": 1, "rate_per_unit": 1.9981}
   ]
 }
