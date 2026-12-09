@@ -4,7 +4,7 @@
   "r030": 941,
   "name": "Сербський динар",
   "name_en": "Serbian Dinar",
-  "updated_at": "2026-12-08T03:32:00Z",
+  "updated_at": "2026-12-09T00:42:31Z",
   "rates": [
     {"date": "2016-11-01", "rate": 22.8102, "units": 100, "rate_per_unit": 0.228102},
     {"date": "2016-11-02", "rate": 22.8102, "units": 100, "rate_per_unit": 0.228102},
@@ -3695,6 +3695,7 @@
     {"date": "2026-12-05", "rate": 4.1702, "units": 10, "rate_per_unit": 0.41702},
     {"date": "2026-12-06", "rate": 4.1702, "units": 10, "rate_per_unit": 0.41702},
     {"date": "2026-12-07", "rate": 4.1426, "units": 10, "rate_per_unit": 0.41426},
-    {"date": "2026-12-08", "rate": 4.1568, "units": 10, "rate_per_unit": 0.41568}
+    {"date": "2026-12-08", "rate": 4.1568, "units": 10, "rate_per_unit": 0.41568},
+    {"date": "2026-12-09", "rate": 4.1532, "units": 10, "rate_per_unit": 0.41532}
   ]
 }

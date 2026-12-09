@@ -4,7 +4,7 @@
   "r030": 458,
   "name": "Малайзійський ринггіт",
   "name_en": "Malaysian Ringgit",
-  "updated_at": "2026-12-08T03:32:00Z",
+  "updated_at": "2026-12-09T00:42:31Z",
   "rates": [
     {"date": "2016-11-01", "rate": 607.5527, "units": 100, "rate_per_unit": 6.075527},
     {"date": "2016-11-02", "rate": 607.5527, "units": 100, "rate_per_unit": 6.075527},
@@ -3695,6 +3695,7 @@
     {"date": "2026-12-05", "rate": 10.865, "units": 1, "rate_per_unit": 10.865},
     {"date": "2026-12-06", "rate": 10.865, "units": 1, "rate_per_unit": 10.865},
     {"date": "2026-12-07", "rate": 10.7739, "units": 1, "rate_per_unit": 10.7739},
-    {"date": "2026-12-08", "rate": 10.8195, "units": 1, "rate_per_unit": 10.8195}
+    {"date": "2026-12-08", "rate": 10.8195, "units": 1, "rate_per_unit": 10.8195},
+    {"date": "2026-12-09", "rate": 10.8716, "units": 1, "rate_per_unit": 10.8716}
   ]
 }

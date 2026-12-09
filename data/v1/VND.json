@@ -4,7 +4,7 @@
   "r030": 704,
   "name": "Донг",
   "name_en": "Dong",
-  "updated_at": "2026-12-08T03:32:00Z",
+  "updated_at": "2026-12-09T00:42:31Z",
   "rates": [
     {"date": "1998-04-07", "rate": 1.5711, "units": 10000, "rate_per_unit": 0.00015711},
     {"date": "1998-05-01", "rate": 1.57, "units": 10000, "rate_per_unit": 0.000157},
@@ -8396,6 +8396,7 @@
     {"date": "2026-12-05", "rate": 1.7234, "units": 1000, "rate_per_unit": 0.0017234},
     {"date": "2026-12-06", "rate": 1.7234, "units": 1000, "rate_per_unit": 0.0017234},
     {"date": "2026-12-07", "rate": 1.7209, "units": 1000, "rate_per_unit": 0.0017209},
-    {"date": "2026-12-08", "rate": 1.7302, "units": 1000, "rate_per_unit": 0.0017302}
+    {"date": "2026-12-08", "rate": 1.7302, "units": 1000, "rate_per_unit": 0.0017302},
+    {"date": "2026-12-09", "rate": 1.7306, "units": 1000, "rate_per_unit": 0.0017306}
   ]
 }

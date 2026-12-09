@@ -4,7 +4,7 @@
   "r030": 344,
   "name": "Гонконгівський долар",
   "name_en": "Hong Kong Dollar",
-  "updated_at": "2026-12-08T03:32:00Z",
+  "updated_at": "2026-12-09T00:42:31Z",
   "rates": [
     {"date": "1996-09-02", "rate": 22.77, "units": 100, "rate_per_unit": 0.2277},
     {"date": "1996-09-03", "rate": 22.76, "units": 100, "rate_per_unit": 0.2276},
@@ -8966,6 +8966,7 @@
     {"date": "2026-12-05", "rate": 5.7834, "units": 1, "rate_per_unit": 5.7834},
     {"date": "2026-12-06", "rate": 5.7834, "units": 1, "rate_per_unit": 5.7834},
     {"date": "2026-12-07", "rate": 5.7588, "units": 1, "rate_per_unit": 5.7588},
-    {"date": "2026-12-08", "rate": 5.7485, "units": 1, "rate_per_unit": 5.7485}
+    {"date": "2026-12-08", "rate": 5.7485, "units": 1, "rate_per_unit": 5.7485},
+    {"date": "2026-12-09", "rate": 5.7495, "units": 1, "rate_per_unit": 5.7495}
   ]
 }
