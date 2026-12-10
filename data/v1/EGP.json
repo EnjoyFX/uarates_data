@@ -4,7 +4,7 @@
   "r030": 818,
   "name": "Єгипетський фунт",
   "name_en": "Egyptian Pound",
-  "updated_at": "2026-12-09T00:42:31Z",
+  "updated_at": "2026-12-10T05:02:40Z",
   "rates": [
     {"date": "1996-09-02", "rate": 51.85, "units": 100, "rate_per_unit": 0.5185},
     {"date": "1996-09-03", "rate": 51.82, "units": 100, "rate_per_unit": 0.5182},
@@ -8975,6 +8975,7 @@
     {"date": "2026-12-06", "rate": 0.8398, "units": 1, "rate_per_unit": 0.8398},
     {"date": "2026-12-07", "rate": 0.8367, "units": 1, "rate_per_unit": 0.8367},
     {"date": "2026-12-08", "rate": 0.8343, "units": 1, "rate_per_unit": 0.8343},
-    {"date": "2026-12-09", "rate": 0.8324, "units": 1, "rate_per_unit": 0.8324}
+    {"date": "2026-12-09", "rate": 0.8324, "units": 1, "rate_per_unit": 0.8324},
+    {"date": "2026-12-10", "rate": 0.835, "units": 1, "rate_per_unit": 0.835}
   ]
 }

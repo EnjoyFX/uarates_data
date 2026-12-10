@@ -4,7 +4,7 @@
   "r030": 764,
   "name": "Бат",
   "name_en": "Baht",
-  "updated_at": "2026-12-09T00:42:31Z",
+  "updated_at": "2026-12-10T05:02:40Z",
   "rates": [
     {"date": "2016-11-01", "rate": 72.8708, "units": 100, "rate_per_unit": 0.728708},
     {"date": "2016-11-02", "rate": 73.0567, "units": 100, "rate_per_unit": 0.730567},
@@ -3696,6 +3696,7 @@
     {"date": "2026-12-06", "rate": 13.3773, "units": 10, "rate_per_unit": 1.33773},
     {"date": "2026-12-07", "rate": 13.2467, "units": 10, "rate_per_unit": 1.32467},
     {"date": "2026-12-08", "rate": 13.311, "units": 10, "rate_per_unit": 1.3311},
-    {"date": "2026-12-09", "rate": 13.2915, "units": 10, "rate_per_unit": 1.32915}
+    {"date": "2026-12-09", "rate": 13.2915, "units": 10, "rate_per_unit": 1.32915},
+    {"date": "2026-12-10", "rate": 13.3092, "units": 10, "rate_per_unit": 1.33092}
   ]
 }

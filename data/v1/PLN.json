@@ -4,7 +4,7 @@
   "r030": 985,
   "name": "Злотий",
   "name_en": "Zloty",
-  "updated_at": "2026-12-09T00:42:31Z",
+  "updated_at": "2026-12-10T05:02:40Z",
   "rates": [
     {"date": "1997-11-12", "rate": 53.8, "units": 100, "rate_per_unit": 0.538},
     {"date": "1997-11-13", "rate": 53.55, "units": 100, "rate_per_unit": 0.5355},
@@ -10625,6 +10625,7 @@
     {"date": "2026-12-06", "rate": 11.0582, "units": 1, "rate_per_unit": 11.0582},
     {"date": "2026-12-07", "rate": 10.9555, "units": 1, "rate_per_unit": 10.9555},
     {"date": "2026-12-08", "rate": 11.0231, "units": 1, "rate_per_unit": 11.0231},
-    {"date": "2026-12-09", "rate": 11.0029, "units": 1, "rate_per_unit": 11.0029}
+    {"date": "2026-12-09", "rate": 11.0029, "units": 1, "rate_per_unit": 11.0029},
+    {"date": "2026-12-10", "rate": 11.0271, "units": 1, "rate_per_unit": 11.0271}
   ]
 }
