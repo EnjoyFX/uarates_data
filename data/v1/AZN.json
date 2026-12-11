@@ -4,7 +4,7 @@
   "r030": 944,
   "name": "Азербайджанський манат",
   "name_en": "Azerbaijan Manat",
-  "updated_at": "2026-12-10T05:02:40Z",
+  "updated_at": "2026-12-11T07:08:10Z",
   "rates": [
     {"date": "2014-04-04", "rate": 1478.9778, "units": 100, "rate_per_unit": 14.789778},
     {"date": "2014-04-05", "rate": 1478.9778, "units": 100, "rate_per_unit": 14.789778},
@@ -4639,6 +4639,7 @@
     {"date": "2026-12-07", "rate": 26.53, "units": 1, "rate_per_unit": 26.53},
     {"date": "2026-12-08", "rate": 26.4849, "units": 1, "rate_per_unit": 26.4849},
     {"date": "2026-12-09", "rate": 26.48, "units": 1, "rate_per_unit": 26.48},
-    {"date": "2026-12-10", "rate": 26.5543, "units": 1, "rate_per_unit": 26.5543}
+    {"date": "2026-12-10", "rate": 26.5543, "units": 1, "rate_per_unit": 26.5543},
+    {"date": "2026-12-11", "rate": 26.6006, "units": 1, "rate_per_unit": 26.6006}
   ]
 }

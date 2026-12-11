@@ -4,7 +4,7 @@
   "r030": 348,
   "name": "Форинт",
   "name_en": "Forint",
-  "updated_at": "2026-12-10T05:02:40Z",
+  "updated_at": "2026-12-11T07:08:10Z",
   "rates": [
     {"date": "1996-09-02", "rate": 11.64, "units": 1000, "rate_per_unit": 0.01164},
     {"date": "1996-09-03", "rate": 11.63, "units": 1000, "rate_per_unit": 0.01163},
@@ -11050,6 +11050,7 @@
     {"date": "2026-12-07", "rate": 13.1778, "units": 100, "rate_per_unit": 0.131778},
     {"date": "2026-12-08", "rate": 13.2508, "units": 100, "rate_per_unit": 0.132508},
     {"date": "2026-12-09", "rate": 13.2559, "units": 100, "rate_per_unit": 0.132559},
-    {"date": "2026-12-10", "rate": 13.3233, "units": 100, "rate_per_unit": 0.133233}
+    {"date": "2026-12-10", "rate": 13.3233, "units": 100, "rate_per_unit": 0.133233},
+    {"date": "2026-12-11", "rate": 13.3729, "units": 100, "rate_per_unit": 0.133729}
   ]
 }

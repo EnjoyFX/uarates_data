@@ -4,7 +4,7 @@
   "r030": 498,
   "name": "Молдовський лей",
   "name_en": "Moldovan Leu",
-  "updated_at": "2026-12-10T05:02:40Z",
+  "updated_at": "2026-12-11T07:08:10Z",
   "rates": [
     {"date": "1996-09-02", "rate": 38.03, "units": 100, "rate_per_unit": 0.3803},
     {"date": "1996-09-03", "rate": 38.01, "units": 100, "rate_per_unit": 0.3801},
@@ -11050,6 +11050,7 @@
     {"date": "2026-12-07", "rate": 2.427, "units": 1, "rate_per_unit": 2.427},
     {"date": "2026-12-08", "rate": 2.4257, "units": 1, "rate_per_unit": 2.4257},
     {"date": "2026-12-09", "rate": 2.4277, "units": 1, "rate_per_unit": 2.4277},
-    {"date": "2026-12-10", "rate": 2.4324, "units": 1, "rate_per_unit": 2.4324}
+    {"date": "2026-12-10", "rate": 2.4324, "units": 1, "rate_per_unit": 2.4324},
+    {"date": "2026-12-11", "rate": 2.4479, "units": 1, "rate_per_unit": 2.4479}
   ]
 }
