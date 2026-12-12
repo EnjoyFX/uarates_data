@@ -4,7 +4,7 @@
   "r030": 978,
   "name": "Євро",
   "name_en": "Euro",
-  "updated_at": "2026-12-11T07:08:10Z",
+  "updated_at": "2026-12-12T07:04:25Z",
   "rates": [
     {"date": "1999-01-01", "rate": 399.8452, "units": 100, "rate_per_unit": 3.998452},
     {"date": "1999-01-02", "rate": 399.8452, "units": 100, "rate_per_unit": 3.998452},
@@ -10212,6 +10212,9 @@
     {"date": "2026-12-08", "rate": 48.9118, "units": 1, "rate_per_unit": 48.9118},
     {"date": "2026-12-09", "rate": 48.8557, "units": 1, "rate_per_unit": 48.8557},
     {"date": "2026-12-10", "rate": 49.0733, "units": 1, "rate_per_unit": 49.0733},
-    {"date": "2026-12-11", "rate": 49.1597, "units": 1, "rate_per_unit": 49.1597}
+    {"date": "2026-12-11", "rate": 49.1597, "units": 1, "rate_per_unit": 49.1597},
+    {"date": "2026-12-12", "rate": 49.1597, "units": 1, "rate_per_unit": 49.1597},
+    {"date": "2026-12-13", "rate": 49.1597, "units": 1, "rate_per_unit": 49.1597},
+    {"date": "2026-12-14", "rate": 48.9931, "units": 1, "rate_per_unit": 48.9931}
   ]
 }
