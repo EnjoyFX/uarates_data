@@ -4,7 +4,7 @@
   "r030": 710,
   "name": "Ренд",
   "name_en": "Rand",
-  "updated_at": "2026-12-15T11:26:55Z",
+  "updated_at": "2026-12-15T13:29:37Z",
   "rates": [
     {"date": "2016-11-01", "rate": 188.0982, "units": 100, "rate_per_unit": 1.880982},
     {"date": "2016-11-02", "rate": 188.0982, "units": 100, "rate_per_unit": 1.880982},
@@ -3702,6 +3702,7 @@
     {"date": "2026-12-12", "rate": 2.597, "units": 1, "rate_per_unit": 2.597},
     {"date": "2026-12-13", "rate": 2.597, "units": 1, "rate_per_unit": 2.597},
     {"date": "2026-12-14", "rate": 2.5864, "units": 1, "rate_per_unit": 2.5864},
-    {"date": "2026-12-15", "rate": 2.5813, "units": 1, "rate_per_unit": 2.5813}
+    {"date": "2026-12-15", "rate": 2.5813, "units": 1, "rate_per_unit": 2.5813},
+    {"date": "2026-12-16", "rate": 2.5777, "units": 1, "rate_per_unit": 2.5777}
   ]
 }

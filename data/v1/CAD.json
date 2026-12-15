@@ -4,7 +4,7 @@
   "r030": 124,
   "name": "Канадський долар",
   "name_en": "Canadian Dollar",
-  "updated_at": "2026-12-15T11:26:55Z",
+  "updated_at": "2026-12-15T13:29:37Z",
   "rates": [
     {"date": "1996-09-02", "rate": 128.74, "units": 100, "rate_per_unit": 1.2874},
     {"date": "1996-09-03", "rate": 128.56, "units": 100, "rate_per_unit": 1.2856},
@@ -11055,6 +11055,7 @@
     {"date": "2026-12-12", "rate": 31.6123, "units": 1, "rate_per_unit": 31.6123},
     {"date": "2026-12-13", "rate": 31.6123, "units": 1, "rate_per_unit": 31.6123},
     {"date": "2026-12-14", "rate": 31.5333, "units": 1, "rate_per_unit": 31.5333},
-    {"date": "2026-12-15", "rate": 31.4894, "units": 1, "rate_per_unit": 31.4894}
+    {"date": "2026-12-15", "rate": 31.4894, "units": 1, "rate_per_unit": 31.4894},
+    {"date": "2026-12-16", "rate": 31.4106, "units": 1, "rate_per_unit": 31.4106}
   ]
 }
