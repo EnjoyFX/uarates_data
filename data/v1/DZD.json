@@ -4,7 +4,7 @@
   "r030": 12,
   "name": "Алжирський динар",
   "name_en": "Algerian Dinar",
-  "updated_at": "2026-12-12T07:04:25Z",
+  "updated_at": "2026-12-15T11:26:55Z",
   "rates": [
     {"date": "2016-11-01", "rate": 23.2102, "units": 100, "rate_per_unit": 0.232102},
     {"date": "2016-11-02", "rate": 23.2102, "units": 100, "rate_per_unit": 0.232102},
@@ -3701,6 +3701,7 @@
     {"date": "2026-12-11", "rate": 3.2688, "units": 10, "rate_per_unit": 0.32688},
     {"date": "2026-12-12", "rate": 3.2688, "units": 10, "rate_per_unit": 0.32688},
     {"date": "2026-12-13", "rate": 3.2688, "units": 10, "rate_per_unit": 0.32688},
-    {"date": "2026-12-14", "rate": 3.2622, "units": 10, "rate_per_unit": 0.32622}
+    {"date": "2026-12-14", "rate": 3.2622, "units": 10, "rate_per_unit": 0.32622},
+    {"date": "2026-12-15", "rate": 3.2648, "units": 10, "rate_per_unit": 0.32648}
   ]
 }
