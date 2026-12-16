@@ -4,7 +4,7 @@
   "r030": 356,
   "name": "Індійська рупія",
   "name_en": "Indian Rupee",
-  "updated_at": "2026-12-15T13:29:37Z",
+  "updated_at": "2026-12-16T22:12:31Z",
   "rates": [
     {"date": "1996-09-02", "rate": 49.47, "units": 1000, "rate_per_unit": 0.04947},
     {"date": "1996-09-03", "rate": 49.44, "units": 1000, "rate_per_unit": 0.04944},
@@ -8974,6 +8974,7 @@
     {"date": "2026-12-13", "rate": 4.8786, "units": 10, "rate_per_unit": 0.48786},
     {"date": "2026-12-14", "rate": 4.8943, "units": 10, "rate_per_unit": 0.48943},
     {"date": "2026-12-15", "rate": 4.9171, "units": 10, "rate_per_unit": 0.49171},
-    {"date": "2026-12-16", "rate": 4.9237, "units": 10, "rate_per_unit": 0.49237}
+    {"date": "2026-12-16", "rate": 4.9237, "units": 10, "rate_per_unit": 0.49237},
+    {"date": "2026-12-17", "rate": 4.9214, "units": 10, "rate_per_unit": 0.49214}
   ]
 }

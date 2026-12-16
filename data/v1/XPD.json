@@ -4,7 +4,7 @@
   "r030": 964,
   "name": "Паладій",
   "name_en": "Palladium",
-  "updated_at": "2026-12-15T13:29:37Z",
+  "updated_at": "2026-12-16T22:12:31Z",
   "rates": [
     {"date": "2000-09-08", "rate": 38939.66, "units": 10, "rate_per_unit": 3893.966},
     {"date": "2000-09-27", "rate": 38893.86, "units": 10, "rate_per_unit": 3889.386},
@@ -9581,6 +9581,7 @@
     {"date": "2026-12-13", "rate": 42275.45, "units": 1, "rate_per_unit": 42275.45},
     {"date": "2026-12-14", "rate": 41495.49, "units": 1, "rate_per_unit": 41495.49},
     {"date": "2026-12-15", "rate": 40524.67, "units": 1, "rate_per_unit": 40524.67},
-    {"date": "2026-12-16", "rate": 40850.48, "units": 1, "rate_per_unit": 40850.48}
+    {"date": "2026-12-16", "rate": 40850.48, "units": 1, "rate_per_unit": 40850.48},
+    {"date": "2026-12-17", "rate": 39984.8, "units": 1, "rate_per_unit": 39984.8}
   ]
 }

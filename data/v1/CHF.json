@@ -4,7 +4,7 @@
   "r030": 756,
   "name": "Швейцарський франк",
   "name_en": "Swiss Franc",
-  "updated_at": "2026-12-15T13:29:37Z",
+  "updated_at": "2026-12-16T22:12:31Z",
   "rates": [
     {"date": "1996-09-02", "rate": 146.68, "units": 100, "rate_per_unit": 1.4668},
     {"date": "1996-09-03", "rate": 146.1, "units": 100, "rate_per_unit": 1.461},
@@ -11056,6 +11056,7 @@
     {"date": "2026-12-13", "rate": 52.751, "units": 1, "rate_per_unit": 52.751},
     {"date": "2026-12-14", "rate": 52.7508, "units": 1, "rate_per_unit": 52.7508},
     {"date": "2026-12-15", "rate": 52.4255, "units": 1, "rate_per_unit": 52.4255},
-    {"date": "2026-12-16", "rate": 52.2397, "units": 1, "rate_per_unit": 52.2397}
+    {"date": "2026-12-16", "rate": 52.2397, "units": 1, "rate_per_unit": 52.2397},
+    {"date": "2026-12-17", "rate": 52.0234, "units": 1, "rate_per_unit": 52.0234}
   ]
 }

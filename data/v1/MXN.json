@@ -4,7 +4,7 @@
   "r030": 484,
   "name": "Мексиканське песо",
   "name_en": "Mexican Peso",
-  "updated_at": "2026-12-15T13:29:37Z",
+  "updated_at": "2026-12-16T22:12:31Z",
   "rates": [
     {"date": "1998-04-07", "rate": 23.9676, "units": 100, "rate_per_unit": 0.239676},
     {"date": "1998-05-01", "rate": 24.02, "units": 100, "rate_per_unit": 0.2402},
@@ -8404,6 +8404,7 @@
     {"date": "2026-12-13", "rate": 2.2845, "units": 1, "rate_per_unit": 2.2845},
     {"date": "2026-12-14", "rate": 2.2697, "units": 1, "rate_per_unit": 2.2697},
     {"date": "2026-12-15", "rate": 2.2723, "units": 1, "rate_per_unit": 2.2723},
-    {"date": "2026-12-16", "rate": 2.2902, "units": 1, "rate_per_unit": 2.2902}
+    {"date": "2026-12-16", "rate": 2.2902, "units": 1, "rate_per_unit": 2.2902},
+    {"date": "2026-12-17", "rate": 2.2772, "units": 1, "rate_per_unit": 2.2772}
   ]
 }
