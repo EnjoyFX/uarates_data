@@ -4,7 +4,7 @@
   "r030": 682,
   "name": "Саудівський ріял",
   "name_en": "Saudi Riyal",
-  "updated_at": "2026-12-16T22:12:31Z",
+  "updated_at": "2026-12-17T19:00:17Z",
   "rates": [
     {"date": "1996-09-02", "rate": 46.95, "units": 100, "rate_per_unit": 0.4695},
     {"date": "1996-09-03", "rate": 46.93, "units": 100, "rate_per_unit": 0.4693},
@@ -8983,6 +8983,7 @@
     {"date": "2026-12-14", "rate": 12.0496, "units": 1, "rate_per_unit": 12.0496},
     {"date": "2026-12-15", "rate": 12.0771, "units": 1, "rate_per_unit": 12.0771},
     {"date": "2026-12-16", "rate": 12.0773, "units": 1, "rate_per_unit": 12.0773},
-    {"date": "2026-12-17", "rate": 12.0787, "units": 1, "rate_per_unit": 12.0787}
+    {"date": "2026-12-17", "rate": 12.0787, "units": 1, "rate_per_unit": 12.0787},
+    {"date": "2026-12-18", "rate": 12.0623, "units": 1, "rate_per_unit": 12.0623}
   ]
 }

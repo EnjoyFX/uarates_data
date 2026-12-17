@@ -4,7 +4,7 @@
   "r030": 392,
   "name": "Єна",
   "name_en": "Yen",
-  "updated_at": "2026-12-16T22:12:31Z",
+  "updated_at": "2026-12-17T19:00:17Z",
   "rates": [
     {"date": "1996-09-02", "rate": 16.2, "units": 1000, "rate_per_unit": 0.0162},
     {"date": "1996-09-03", "rate": 16.13, "units": 1000, "rate_per_unit": 0.01613},
@@ -11057,6 +11057,7 @@
     {"date": "2026-12-14", "rate": 2.807, "units": 10, "rate_per_unit": 0.2807},
     {"date": "2026-12-15", "rate": 2.8006, "units": 10, "rate_per_unit": 0.28006},
     {"date": "2026-12-16", "rate": 2.7996, "units": 10, "rate_per_unit": 0.27996},
-    {"date": "2026-12-17", "rate": 2.7968, "units": 10, "rate_per_unit": 0.27968}
+    {"date": "2026-12-17", "rate": 2.7968, "units": 10, "rate_per_unit": 0.27968},
+    {"date": "2026-12-18", "rate": 2.7955, "units": 10, "rate_per_unit": 0.27955}
   ]
 }

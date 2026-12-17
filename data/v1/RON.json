@@ -4,7 +4,7 @@
   "r030": 946,
   "name": "Румунський лей",
   "name_en": "Romanian Leu",
-  "updated_at": "2026-12-16T22:12:31Z",
+  "updated_at": "2026-12-17T19:00:17Z",
   "rates": [
     {"date": "2014-05-01", "rate": 354.2672, "units": 100, "rate_per_unit": 3.542672},
     {"date": "2014-05-02", "rate": 354.2672, "units": 100, "rate_per_unit": 3.542672},
@@ -4591,6 +4591,7 @@
     {"date": "2026-12-14", "rate": 9.1583, "units": 1, "rate_per_unit": 9.1583},
     {"date": "2026-12-15", "rate": 9.1212, "units": 1, "rate_per_unit": 9.1212},
     {"date": "2026-12-16", "rate": 9.105, "units": 1, "rate_per_unit": 9.105},
-    {"date": "2026-12-17", "rate": 9.0818, "units": 1, "rate_per_unit": 9.0818}
+    {"date": "2026-12-17", "rate": 9.0818, "units": 1, "rate_per_unit": 9.0818},
+    {"date": "2026-12-18", "rate": 9.0544, "units": 1, "rate_per_unit": 9.0544}
   ]
 }

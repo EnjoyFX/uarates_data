@@ -4,7 +4,7 @@
   "r030": 208,
   "name": "Данська крона",
   "name_en": "Danish Krone",
-  "updated_at": "2026-12-16T22:12:31Z",
+  "updated_at": "2026-12-17T19:00:17Z",
   "rates": [
     {"date": "1996-09-02", "rate": 30.75, "units": 100, "rate_per_unit": 0.3075},
     {"date": "1996-09-03", "rate": 30.72, "units": 100, "rate_per_unit": 0.3072},
@@ -11057,6 +11057,7 @@
     {"date": "2026-12-14", "rate": 6.554, "units": 1, "rate_per_unit": 6.554},
     {"date": "2026-12-15", "rate": 6.5261, "units": 1, "rate_per_unit": 6.5261},
     {"date": "2026-12-16", "rate": 6.5102, "units": 1, "rate_per_unit": 6.5102},
-    {"date": "2026-12-17", "rate": 6.4954, "units": 1, "rate_per_unit": 6.4954}
+    {"date": "2026-12-17", "rate": 6.4954, "units": 1, "rate_per_unit": 6.4954},
+    {"date": "2026-12-18", "rate": 6.4782, "units": 1, "rate_per_unit": 6.4782}
   ]
 }
