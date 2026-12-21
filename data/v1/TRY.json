@@ -4,7 +4,7 @@
   "r030": 949,
   "name": "Турецька ліра",
   "name_en": "Turkish Lira",
-  "updated_at": "2026-12-18T18:54:30Z",
+  "updated_at": "2026-12-21T22:04:48Z",
   "rates": [
     {"date": "2014-04-04", "rate": 541.6837, "units": 100, "rate_per_unit": 5.416837},
     {"date": "2014-04-05", "rate": 541.6837, "units": 100, "rate_per_unit": 5.416837},
@@ -4650,6 +4650,7 @@
     {"date": "2026-12-18", "rate": 0.882, "units": 1, "rate_per_unit": 0.882},
     {"date": "2026-12-19", "rate": 0.882, "units": 1, "rate_per_unit": 0.882},
     {"date": "2026-12-20", "rate": 0.882, "units": 1, "rate_per_unit": 0.882},
-    {"date": "2026-12-21", "rate": 0.8796, "units": 1, "rate_per_unit": 0.8796}
+    {"date": "2026-12-21", "rate": 0.8796, "units": 1, "rate_per_unit": 0.8796},
+    {"date": "2026-12-22", "rate": 0.8794, "units": 1, "rate_per_unit": 0.8794}
   ]
 }

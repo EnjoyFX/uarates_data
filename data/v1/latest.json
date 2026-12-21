@@ -1,321 +1,321 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T18:54:30Z",
+  "updated_at": "2026-12-21T22:04:48Z",
   "rates": [
     {
       "code": "AED",
-      "date": "2026-12-21",
-      "rate": 12.3126,
+      "date": "2026-12-22",
+      "rate": 12.3164,
       "units": 1,
-      "rate_per_unit": 12.3126
+      "rate_per_unit": 12.3164
     },
     {
       "code": "AUD",
-      "date": "2026-12-21",
-      "rate": 29.2465,
+      "date": "2026-12-22",
+      "rate": 29.3267,
       "units": 1,
-      "rate_per_unit": 29.2465
+      "rate_per_unit": 29.3267
     },
     {
       "code": "AZN",
-      "date": "2026-12-21",
-      "rate": 26.5854,
+      "date": "2026-12-22",
+      "rate": 26.6022,
       "units": 1,
-      "rate_per_unit": 26.5854
+      "rate_per_unit": 26.6022
     },
     {
       "code": "BDT",
-      "date": "2026-12-21",
-      "rate": 3.6289,
+      "date": "2026-12-22",
+      "rate": 3.622,
       "units": 10,
-      "rate_per_unit": 0.36289
+      "rate_per_unit": 0.3622
     },
     {
       "code": "CAD",
-      "date": "2026-12-21",
-      "rate": 31.3204,
+      "date": "2026-12-22",
+      "rate": 31.3794,
       "units": 1,
-      "rate_per_unit": 31.3204
+      "rate_per_unit": 31.3794
     },
     {
       "code": "CHF",
-      "date": "2026-12-21",
-      "rate": 52.132,
+      "date": "2026-12-22",
+      "rate": 52.1548,
       "units": 1,
-      "rate_per_unit": 52.132
+      "rate_per_unit": 52.1548
     },
     {
       "code": "CNY",
-      "date": "2026-12-21",
-      "rate": 6.7448,
+      "date": "2026-12-22",
+      "rate": 6.7452,
       "units": 1,
-      "rate_per_unit": 6.7448
+      "rate_per_unit": 6.7452
     },
     {
       "code": "CZK",
-      "date": "2026-12-21",
-      "rate": 1.9776,
+      "date": "2026-12-22",
+      "rate": 1.9761,
       "units": 1,
-      "rate_per_unit": 1.9776
+      "rate_per_unit": 1.9761
     },
     {
       "code": "DKK",
-      "date": "2026-12-21",
-      "rate": 6.483,
+      "date": "2026-12-22",
+      "rate": 6.4741,
       "units": 1,
-      "rate_per_unit": 6.483
+      "rate_per_unit": 6.4741
     },
     {
       "code": "DZD",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "rate": 3.2315,
       "units": 10,
       "rate_per_unit": 0.32315
     },
     {
       "code": "EGP",
-      "date": "2026-12-21",
-      "rate": 0.8354,
+      "date": "2026-12-22",
+      "rate": 0.8384,
       "units": 1,
-      "rate_per_unit": 0.8354
+      "rate_per_unit": 0.8384
     },
     {
       "code": "EUR",
-      "date": "2026-12-21",
-      "rate": 48.4643,
+      "date": "2026-12-22",
+      "rate": 48.3986,
       "units": 1,
-      "rate_per_unit": 48.4643
+      "rate_per_unit": 48.3986
     },
     {
       "code": "GBP",
-      "date": "2026-12-21",
-      "rate": 57.8439,
+      "date": "2026-12-22",
+      "rate": 57.8189,
       "units": 1,
-      "rate_per_unit": 57.8439
+      "rate_per_unit": 57.8189
     },
     {
       "code": "GEL",
-      "date": "2026-12-21",
-      "rate": 17.4786,
+      "date": "2026-12-22",
+      "rate": 17.5088,
       "units": 1,
-      "rate_per_unit": 17.4786
+      "rate_per_unit": 17.5088
     },
     {
       "code": "HKD",
-      "date": "2026-12-21",
-      "rate": 5.7721,
+      "date": "2026-12-22",
+      "rate": 5.7768,
       "units": 1,
-      "rate_per_unit": 5.7721
+      "rate_per_unit": 5.7768
     },
     {
       "code": "HUF",
-      "date": "2026-12-21",
-      "rate": 13.2441,
+      "date": "2026-12-22",
+      "rate": 13.2262,
       "units": 100,
-      "rate_per_unit": 0.132441
+      "rate_per_unit": 0.132262
     },
     {
       "code": "IDR",
-      "date": "2026-12-21",
-      "rate": 2.4557,
+      "date": "2026-12-22",
+      "rate": 2.4585,
       "units": 1000,
-      "rate_per_unit": 0.0024557
+      "rate_per_unit": 0.0024585
     },
     {
       "code": "ILS",
-      "date": "2026-12-21",
-      "rate": 13.6262,
+      "date": "2026-12-22",
+      "rate": 13.5958,
       "units": 1,
-      "rate_per_unit": 13.6262
+      "rate_per_unit": 13.5958
     },
     {
       "code": "INR",
-      "date": "2026-12-21",
-      "rate": 4.8963,
+      "date": "2026-12-22",
+      "rate": 4.8961,
       "units": 10,
-      "rate_per_unit": 0.48963
+      "rate_per_unit": 0.48961
     },
     {
       "code": "JPY",
-      "date": "2026-12-21",
-      "rate": 2.801,
+      "date": "2026-12-22",
+      "rate": 2.8,
       "units": 10,
-      "rate_per_unit": 0.2801
+      "rate_per_unit": 0.28
     },
     {
       "code": "KRW",
-      "date": "2026-12-21",
-      "rate": 3.358,
+      "date": "2026-12-22",
+      "rate": 3.3916,
       "units": 100,
-      "rate_per_unit": 0.03358
+      "rate_per_unit": 0.033916
     },
     {
       "code": "KZT",
-      "date": "2026-12-21",
-      "rate": 9.7488,
+      "date": "2026-12-22",
+      "rate": 9.7454,
       "units": 100,
-      "rate_per_unit": 0.097488
+      "rate_per_unit": 0.097454
     },
     {
       "code": "LBP",
-      "date": "2026-12-21",
-      "rate": 0.0504,
+      "date": "2026-12-22",
+      "rate": 0.0505,
       "units": 100,
-      "rate_per_unit": 0.000504
+      "rate_per_unit": 0.000505
     },
     {
       "code": "MDL",
-      "date": "2026-12-21",
-      "rate": 2.4149,
+      "date": "2026-12-22",
+      "rate": 2.4243,
       "units": 1,
-      "rate_per_unit": 2.4149
+      "rate_per_unit": 2.4243
     },
     {
       "code": "MXN",
-      "date": "2026-12-21",
-      "rate": 2.2673,
+      "date": "2026-12-22",
+      "rate": 2.2563,
       "units": 1,
-      "rate_per_unit": 2.2673
+      "rate_per_unit": 2.2563
     },
     {
       "code": "MYR",
-      "date": "2026-12-21",
-      "rate": 10.8123,
+      "date": "2026-12-22",
+      "rate": 10.8078,
       "units": 1,
-      "rate_per_unit": 10.8123
+      "rate_per_unit": 10.8078
     },
     {
       "code": "NOK",
-      "date": "2026-12-21",
-      "rate": 4.5222,
+      "date": "2026-12-22",
+      "rate": 4.5411,
       "units": 1,
-      "rate_per_unit": 4.5222
+      "rate_per_unit": 4.5411
     },
     {
       "code": "NZD",
-      "date": "2026-12-21",
-      "rate": 24.2146,
+      "date": "2026-12-22",
+      "rate": 24.2569,
       "units": 1,
-      "rate_per_unit": 24.2146
+      "rate_per_unit": 24.2569
     },
     {
       "code": "PLN",
-      "date": "2026-12-21",
-      "rate": 10.9089,
+      "date": "2026-12-22",
+      "rate": 10.928,
       "units": 1,
-      "rate_per_unit": 10.9089
+      "rate_per_unit": 10.928
     },
     {
       "code": "RON",
-      "date": "2026-12-21",
-      "rate": 9.0604,
+      "date": "2026-12-22",
+      "rate": 9.0489,
       "units": 1,
-      "rate_per_unit": 9.0604
+      "rate_per_unit": 9.0489
     },
     {
       "code": "RSD",
-      "date": "2026-12-21",
-      "rate": 4.1156,
+      "date": "2026-12-22",
+      "rate": 4.1088,
       "units": 10,
-      "rate_per_unit": 0.41156
+      "rate_per_unit": 0.41088
     },
     {
       "code": "SAR",
-      "date": "2026-12-21",
-      "rate": 12.0545,
+      "date": "2026-12-22",
+      "rate": 12.0596,
       "units": 1,
-      "rate_per_unit": 12.0545
+      "rate_per_unit": 12.0596
     },
     {
       "code": "SEK",
-      "date": "2026-12-21",
-      "rate": 4.2919,
+      "date": "2026-12-22",
+      "rate": 4.3006,
       "units": 1,
-      "rate_per_unit": 4.2919
+      "rate_per_unit": 4.3006
     },
     {
       "code": "SGD",
-      "date": "2026-12-21",
-      "rate": 34.7438,
+      "date": "2026-12-22",
+      "rate": 34.7503,
       "units": 1,
-      "rate_per_unit": 34.7438
+      "rate_per_unit": 34.7503
     },
     {
       "code": "THB",
-      "date": "2026-12-21",
-      "rate": 13.2294,
+      "date": "2026-12-22",
+      "rate": 13.2318,
       "units": 10,
-      "rate_per_unit": 1.32294
+      "rate_per_unit": 1.32318
     },
     {
       "code": "TND",
-      "date": "2026-12-21",
-      "rate": 14.4753,
+      "date": "2026-12-22",
+      "rate": 14.4681,
       "units": 1,
-      "rate_per_unit": 14.4753
+      "rate_per_unit": 14.4681
     },
     {
       "code": "TRY",
-      "date": "2026-12-21",
-      "rate": 0.8796,
+      "date": "2026-12-22",
+      "rate": 0.8794,
       "units": 1,
-      "rate_per_unit": 0.8796
+      "rate_per_unit": 0.8794
     },
     {
       "code": "USD",
-      "date": "2026-12-21",
-      "rate": 45.2247,
+      "date": "2026-12-22",
+      "rate": 45.2383,
       "units": 1,
-      "rate_per_unit": 45.2247
+      "rate_per_unit": 45.2383
     },
     {
       "code": "VND",
-      "date": "2026-12-21",
-      "rate": 1.7354,
+      "date": "2026-12-22",
+      "rate": 1.7313,
       "units": 1000,
-      "rate_per_unit": 0.0017354
+      "rate_per_unit": 0.0017313
     },
     {
       "code": "XAG",
-      "date": "2026-12-21",
-      "rate": 1926.66,
+      "date": "2026-12-22",
+      "rate": 1931.62,
       "units": 1,
-      "rate_per_unit": 1926.66
+      "rate_per_unit": 1931.62
     },
     {
       "code": "XAU",
-      "date": "2026-12-21",
-      "rate": 165316.29,
+      "date": "2026-12-22",
+      "rate": 164837.18,
       "units": 1,
-      "rate_per_unit": 165316.29
+      "rate_per_unit": 164837.18
     },
     {
       "code": "XDR",
-      "date": "2026-12-21",
-      "rate": 60.1216,
+      "date": "2026-12-22",
+      "rate": 60.102,
       "units": 1,
-      "rate_per_unit": 60.1216
+      "rate_per_unit": 60.102
     },
     {
       "code": "XPD",
-      "date": "2026-12-21",
-      "rate": 41132.58,
+      "date": "2026-12-22",
+      "rate": 41715.03,
       "units": 1,
-      "rate_per_unit": 41132.58
+      "rate_per_unit": 41715.03
     },
     {
       "code": "XPT",
-      "date": "2026-12-21",
-      "rate": 59211,
+      "date": "2026-12-22",
+      "rate": 60116.79,
       "units": 1,
-      "rate_per_unit": 59211
+      "rate_per_unit": 60116.79
     },
     {
       "code": "ZAR",
-      "date": "2026-12-21",
-      "rate": 2.5536,
+      "date": "2026-12-22",
+      "rate": 2.5515,
       "units": 1,
-      "rate_per_unit": 2.5536
+      "rate_per_unit": 2.5515
     }
   ]
 }
