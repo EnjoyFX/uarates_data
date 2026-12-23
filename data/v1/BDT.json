@@ -4,7 +4,7 @@
   "r030": 50,
   "name": "Така",
   "name_en": "Taka",
-  "updated_at": "2026-12-22T20:26:03Z",
+  "updated_at": "2026-12-23T19:58:20Z",
   "rates": [
     {"date": "2016-11-01", "rate": 32.5784, "units": 100, "rate_per_unit": 0.325784},
     {"date": "2016-11-02", "rate": 32.5784, "units": 100, "rate_per_unit": 0.325784},
@@ -3710,6 +3710,7 @@
     {"date": "2026-12-20", "rate": 3.6308, "units": 10, "rate_per_unit": 0.36308},
     {"date": "2026-12-21", "rate": 3.6289, "units": 10, "rate_per_unit": 0.36289},
     {"date": "2026-12-22", "rate": 3.622, "units": 10, "rate_per_unit": 0.3622},
-    {"date": "2026-12-23", "rate": 3.6118, "units": 10, "rate_per_unit": 0.36118}
+    {"date": "2026-12-23", "rate": 3.6118, "units": 10, "rate_per_unit": 0.36118},
+    {"date": "2026-12-24", "rate": 3.5979, "units": 10, "rate_per_unit": 0.35979}
   ]
 }

@@ -4,7 +4,7 @@
   "r030": 840,
   "name": "Долар США",
   "name_en": "US Dollar",
-  "updated_at": "2026-12-22T20:26:03Z",
+  "updated_at": "2026-12-23T19:58:20Z",
   "rates": [
     {"date": "1996-09-02", "rate": 176.1, "units": 100, "rate_per_unit": 1.761},
     {"date": "1996-09-03", "rate": 176, "units": 100, "rate_per_unit": 1.76},
@@ -11063,6 +11063,7 @@
     {"date": "2026-12-20", "rate": 45.2542, "units": 1, "rate_per_unit": 45.2542},
     {"date": "2026-12-21", "rate": 45.2247, "units": 1, "rate_per_unit": 45.2247},
     {"date": "2026-12-22", "rate": 45.2383, "units": 1, "rate_per_unit": 45.2383},
-    {"date": "2026-12-23", "rate": 45.1318, "units": 1, "rate_per_unit": 45.1318}
+    {"date": "2026-12-23", "rate": 45.1318, "units": 1, "rate_per_unit": 45.1318},
+    {"date": "2026-12-24", "rate": 44.9851, "units": 1, "rate_per_unit": 44.9851}
   ]
 }

@@ -4,7 +4,7 @@
   "r030": 826,
   "name": "Фунт стерлінгів",
   "name_en": "Pound Sterling",
-  "updated_at": "2026-12-22T20:26:03Z",
+  "updated_at": "2026-12-23T19:58:20Z",
   "rates": [
     {"date": "1996-09-02", "rate": 274.18, "units": 100, "rate_per_unit": 2.7418},
     {"date": "1996-09-03", "rate": 275.1, "units": 100, "rate_per_unit": 2.751},
@@ -11071,6 +11071,7 @@
     {"date": "2026-12-20", "rate": 57.8174, "units": 1, "rate_per_unit": 57.8174},
     {"date": "2026-12-21", "rate": 57.8439, "units": 1, "rate_per_unit": 57.8439},
     {"date": "2026-12-22", "rate": 57.8189, "units": 1, "rate_per_unit": 57.8189},
-    {"date": "2026-12-23", "rate": 57.6921, "units": 1, "rate_per_unit": 57.6921}
+    {"date": "2026-12-23", "rate": 57.6921, "units": 1, "rate_per_unit": 57.6921},
+    {"date": "2026-12-24", "rate": 57.4188, "units": 1, "rate_per_unit": 57.4188}
   ]
 }

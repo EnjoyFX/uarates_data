@@ -4,7 +4,7 @@
   "r030": 578,
   "name": "Норвезька крона",
   "name_en": "Norwegian Krone",
-  "updated_at": "2026-12-22T20:26:03Z",
+  "updated_at": "2026-12-23T19:58:20Z",
   "rates": [
     {"date": "1996-09-02", "rate": 27.46, "units": 100, "rate_per_unit": 0.2746},
     {"date": "1996-09-03", "rate": 27.43, "units": 100, "rate_per_unit": 0.2743},
@@ -11063,6 +11063,7 @@
     {"date": "2026-12-20", "rate": 4.49, "units": 1, "rate_per_unit": 4.49},
     {"date": "2026-12-21", "rate": 4.5222, "units": 1, "rate_per_unit": 4.5222},
     {"date": "2026-12-22", "rate": 4.5411, "units": 1, "rate_per_unit": 4.5411},
-    {"date": "2026-12-23", "rate": 4.5483, "units": 1, "rate_per_unit": 4.5483}
+    {"date": "2026-12-23", "rate": 4.5483, "units": 1, "rate_per_unit": 4.5483},
+    {"date": "2026-12-24", "rate": 4.5195, "units": 1, "rate_per_unit": 4.5195}
   ]
 }
