@@ -4,7 +4,7 @@
   "r030": 702,
   "name": "Сінгапурський долар",
   "name_en": "Singapore Dollar",
-  "updated_at": "2026-12-23T19:58:20Z",
+  "updated_at": "2026-12-24T19:58:59Z",
   "rates": [
     {"date": "1996-09-02", "rate": 124.85, "units": 100, "rate_per_unit": 1.2485},
     {"date": "1996-09-03", "rate": 124.78, "units": 100, "rate_per_unit": 1.2478},
@@ -11064,6 +11064,7 @@
     {"date": "2026-12-21", "rate": 34.7438, "units": 1, "rate_per_unit": 34.7438},
     {"date": "2026-12-22", "rate": 34.7503, "units": 1, "rate_per_unit": 34.7503},
     {"date": "2026-12-23", "rate": 34.6994, "units": 1, "rate_per_unit": 34.6994},
-    {"date": "2026-12-24", "rate": 34.5696, "units": 1, "rate_per_unit": 34.5696}
+    {"date": "2026-12-24", "rate": 34.5696, "units": 1, "rate_per_unit": 34.5696},
+    {"date": "2026-12-25", "rate": 34.5954, "units": 1, "rate_per_unit": 34.5954}
   ]
 }

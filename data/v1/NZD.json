@@ -4,7 +4,7 @@
   "r030": 554,
   "name": "Новозеландський долар",
   "name_en": "New Zealand Dollar",
-  "updated_at": "2026-12-23T19:58:20Z",
+  "updated_at": "2026-12-24T19:58:59Z",
   "rates": [
     {"date": "1996-09-02", "rate": 122.2, "units": 100, "rate_per_unit": 1.222},
     {"date": "1996-09-03", "rate": 122.13, "units": 100, "rate_per_unit": 1.2213},
@@ -8990,6 +8990,7 @@
     {"date": "2026-12-21", "rate": 24.2146, "units": 1, "rate_per_unit": 24.2146},
     {"date": "2026-12-22", "rate": 24.2569, "units": 1, "rate_per_unit": 24.2569},
     {"date": "2026-12-23", "rate": 24.2653, "units": 1, "rate_per_unit": 24.2653},
-    {"date": "2026-12-24", "rate": 24.1585, "units": 1, "rate_per_unit": 24.1585}
+    {"date": "2026-12-24", "rate": 24.1585, "units": 1, "rate_per_unit": 24.1585},
+    {"date": "2026-12-25", "rate": 24.2041, "units": 1, "rate_per_unit": 24.2041}
   ]
 }
