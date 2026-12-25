@@ -4,7 +4,7 @@
   "r030": 410,
   "name": "Вона",
   "name_en": "Won",
-  "updated_at": "2026-12-24T19:58:59Z",
+  "updated_at": "2026-12-25T19:50:16Z",
   "rates": [
     {"date": "1996-09-02", "rate": 21.52, "units": 10000, "rate_per_unit": 0.002152},
     {"date": "1996-09-03", "rate": 21.51, "units": 10000, "rate_per_unit": 0.002151},
@@ -8991,6 +8991,9 @@
     {"date": "2026-12-22", "rate": 3.3916, "units": 100, "rate_per_unit": 0.033916},
     {"date": "2026-12-23", "rate": 3.3698, "units": 100, "rate_per_unit": 0.033698},
     {"date": "2026-12-24", "rate": 3.3586, "units": 100, "rate_per_unit": 0.033586},
-    {"date": "2026-12-25", "rate": 3.3669, "units": 100, "rate_per_unit": 0.033669}
+    {"date": "2026-12-25", "rate": 3.3669, "units": 100, "rate_per_unit": 0.033669},
+    {"date": "2026-12-26", "rate": 3.3669, "units": 100, "rate_per_unit": 0.033669},
+    {"date": "2026-12-27", "rate": 3.3669, "units": 100, "rate_per_unit": 0.033669},
+    {"date": "2026-12-28", "rate": 3.3563, "units": 100, "rate_per_unit": 0.033563}
   ]
 }
