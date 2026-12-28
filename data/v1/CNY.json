@@ -4,7 +4,7 @@
   "r030": 156,
   "name": "Юань Женьміньбі",
   "name_en": "Yuan Renminbi ",
-  "updated_at": "2026-12-25T19:50:16Z",
+  "updated_at": "2026-12-28T23:49:06Z",
   "rates": [
     {"date": "1996-09-02", "rate": 21.2, "units": 100, "rate_per_unit": 0.212},
     {"date": "1996-09-03", "rate": 21.19, "units": 100, "rate_per_unit": 0.2119},
@@ -9018,6 +9018,7 @@
     {"date": "2026-12-25", "rate": 6.7295, "units": 1, "rate_per_unit": 6.7295},
     {"date": "2026-12-26", "rate": 6.7295, "units": 1, "rate_per_unit": 6.7295},
     {"date": "2026-12-27", "rate": 6.7295, "units": 1, "rate_per_unit": 6.7295},
-    {"date": "2026-12-28", "rate": 6.6892, "units": 1, "rate_per_unit": 6.6892}
+    {"date": "2026-12-28", "rate": 6.6892, "units": 1, "rate_per_unit": 6.6892},
+    {"date": "2026-12-29", "rate": 6.7279, "units": 1, "rate_per_unit": 6.7279}
   ]
 }

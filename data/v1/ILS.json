@@ -4,7 +4,7 @@
   "r030": 376,
   "name": "Новий ізраїльський шекель",
   "name_en": "New Israeli Sheqel",
-  "updated_at": "2026-12-25T19:50:16Z",
+  "updated_at": "2026-12-28T23:49:06Z",
   "rates": [
     {"date": "1996-09-02", "rate": 55.86, "units": 100, "rate_per_unit": 0.5586},
     {"date": "1996-09-03", "rate": 55.83, "units": 100, "rate_per_unit": 0.5583},
@@ -8986,6 +8986,7 @@
     {"date": "2026-12-25", "rate": 13.6035, "units": 1, "rate_per_unit": 13.6035},
     {"date": "2026-12-26", "rate": 13.6035, "units": 1, "rate_per_unit": 13.6035},
     {"date": "2026-12-27", "rate": 13.6035, "units": 1, "rate_per_unit": 13.6035},
-    {"date": "2026-12-28", "rate": 13.545, "units": 1, "rate_per_unit": 13.545}
+    {"date": "2026-12-28", "rate": 13.545, "units": 1, "rate_per_unit": 13.545},
+    {"date": "2026-12-29", "rate": 13.4997, "units": 1, "rate_per_unit": 13.4997}
   ]
 }
