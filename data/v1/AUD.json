@@ -4,7 +4,7 @@
   "r030": 36,
   "name": "Австралійський долар",
   "name_en": "Australian Dollar",
-  "updated_at": "2026-12-28T23:49:06Z",
+  "updated_at": "2026-12-29T21:12:41Z",
   "rates": [
     {"date": "1996-09-02", "rate": 139.12, "units": 100, "rate_per_unit": 1.3912},
     {"date": "1996-09-03", "rate": 139.08, "units": 100, "rate_per_unit": 1.3908},
@@ -11069,6 +11069,7 @@
     {"date": "2026-12-26", "rate": 29.2887, "units": 1, "rate_per_unit": 29.2887},
     {"date": "2026-12-27", "rate": 29.2887, "units": 1, "rate_per_unit": 29.2887},
     {"date": "2026-12-28", "rate": 29.2184, "units": 1, "rate_per_unit": 29.2184},
-    {"date": "2026-12-29", "rate": 29.2051, "units": 1, "rate_per_unit": 29.2051}
+    {"date": "2026-12-29", "rate": 29.2051, "units": 1, "rate_per_unit": 29.2051},
+    {"date": "2026-12-30", "rate": 29.4033, "units": 1, "rate_per_unit": 29.4033}
   ]
 }

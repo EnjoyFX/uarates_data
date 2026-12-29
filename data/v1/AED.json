@@ -4,7 +4,7 @@
   "r030": 784,
   "name": "Дирхам ОАЕ",
   "name_en": "UAE Dirham",
-  "updated_at": "2026-12-28T23:49:06Z",
+  "updated_at": "2026-12-29T21:12:41Z",
   "rates": [
     {"date": "2016-11-01", "rate": 694.6946, "units": 100, "rate_per_unit": 6.946946},
     {"date": "2016-11-02", "rate": 694.6946, "units": 100, "rate_per_unit": 6.946946},
@@ -3716,6 +3716,7 @@
     {"date": "2026-12-26", "rate": 12.2393, "units": 1, "rate_per_unit": 12.2393},
     {"date": "2026-12-27", "rate": 12.2393, "units": 1, "rate_per_unit": 12.2393},
     {"date": "2026-12-28", "rate": 12.2043, "units": 1, "rate_per_unit": 12.2043},
-    {"date": "2026-12-29", "rate": 12.2431, "units": 1, "rate_per_unit": 12.2431}
+    {"date": "2026-12-29", "rate": 12.2431, "units": 1, "rate_per_unit": 12.2431},
+    {"date": "2026-12-30", "rate": 12.2801, "units": 1, "rate_per_unit": 12.2801}
   ]
 }
