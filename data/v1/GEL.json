@@ -4,7 +4,7 @@
   "r030": 981,
   "name": "Ларі",
   "name_en": "Lari",
-  "updated_at": "2026-12-30T23:44:44Z",
+  "updated_at": "2026-12-31T20:55:34Z",
   "rates": [
     {"date": "1996-09-02", "rate": 139.76, "units": 100, "rate_per_unit": 1.3976},
     {"date": "1996-09-03", "rate": 139.68, "units": 100, "rate_per_unit": 1.3968},
@@ -8947,6 +8947,7 @@
     {"date": "2026-12-28", "rate": 17.3393, "units": 1, "rate_per_unit": 17.3393},
     {"date": "2026-12-29", "rate": 17.3817, "units": 1, "rate_per_unit": 17.3817},
     {"date": "2026-12-30", "rate": 17.4442, "units": 1, "rate_per_unit": 17.4442},
-    {"date": "2026-12-31", "rate": 17.5124, "units": 1, "rate_per_unit": 17.5124}
+    {"date": "2026-12-31", "rate": 17.5124, "units": 1, "rate_per_unit": 17.5124},
+    {"date": "2027-01-01", "rate": 17.562, "units": 1, "rate_per_unit": 17.562}
   ]
 }

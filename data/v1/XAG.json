@@ -4,7 +4,7 @@
   "r030": 961,
   "name": "Срібло",
   "name_en": "Silver",
-  "updated_at": "2026-12-30T23:44:44Z",
+  "updated_at": "2026-12-31T20:55:34Z",
   "rates": [
     {"date": "1997-08-28", "rate": 8.64, "units": 1, "rate_per_unit": 8.64},
     {"date": "1997-08-29", "rate": 8.65, "units": 1, "rate_per_unit": 8.65},
@@ -9717,6 +9717,7 @@
     {"date": "2026-12-28", "rate": 1852.88, "units": 1, "rate_per_unit": 1852.88},
     {"date": "2026-12-29", "rate": 1878.57, "units": 1, "rate_per_unit": 1878.57},
     {"date": "2026-12-30", "rate": 1917.91, "units": 1, "rate_per_unit": 1917.91},
-    {"date": "2026-12-31", "rate": 1854.77, "units": 1, "rate_per_unit": 1854.77}
+    {"date": "2026-12-31", "rate": 1854.77, "units": 1, "rate_per_unit": 1854.77},
+    {"date": "2027-01-01", "rate": 1909.36, "units": 1, "rate_per_unit": 1909.36}
   ]
 }
