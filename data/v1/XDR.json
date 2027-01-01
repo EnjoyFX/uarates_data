@@ -4,7 +4,7 @@
   "r030": 960,
   "name": "СПЗ (спеціальні права запозичення)",
   "name_en": "SDR (Special Drawing Right)",
-  "updated_at": "2026-12-31T20:55:34Z",
+  "updated_at": "2027-01-01T21:20:29Z",
   "rates": [
     {"date": "1997-11-12", "rate": 259.82, "units": 100, "rate_per_unit": 2.5982},
     {"date": "1997-11-13", "rate": 258.82, "units": 100, "rate_per_unit": 2.5882},
@@ -10648,6 +10648,9 @@
     {"date": "2026-12-29", "rate": 59.7063, "units": 1, "rate_per_unit": 59.7063},
     {"date": "2026-12-30", "rate": 59.8993, "units": 1, "rate_per_unit": 59.8993},
     {"date": "2026-12-31", "rate": 59.9353, "units": 1, "rate_per_unit": 59.9353},
-    {"date": "2027-01-01", "rate": 60.0797, "units": 1, "rate_per_unit": 60.0797}
+    {"date": "2027-01-01", "rate": 60.0797, "units": 1, "rate_per_unit": 60.0797},
+    {"date": "2027-01-02", "rate": 60.0797, "units": 1, "rate_per_unit": 60.0797},
+    {"date": "2027-01-03", "rate": 60.0797, "units": 1, "rate_per_unit": 60.0797},
+    {"date": "2027-01-04", "rate": 59.8012, "units": 1, "rate_per_unit": 59.8012}
   ]
 }

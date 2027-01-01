@@ -4,7 +4,7 @@
   "r030": 959,
   "name": "Золото",
   "name_en": "Gold",
-  "updated_at": "2026-12-31T20:55:34Z",
+  "updated_at": "2027-01-01T21:20:29Z",
   "rates": [
     {"date": "1996-09-03", "rate": 679.8, "units": 1, "rate_per_unit": 679.8},
     {"date": "1996-09-10", "rate": 677.6, "units": 1, "rate_per_unit": 677.6},
@@ -9746,6 +9746,9 @@
     {"date": "2026-12-29", "rate": 161880.91, "units": 1, "rate_per_unit": 161880.91},
     {"date": "2026-12-30", "rate": 162451.3, "units": 1, "rate_per_unit": 162451.3},
     {"date": "2026-12-31", "rate": 160276.58, "units": 1, "rate_per_unit": 160276.58},
-    {"date": "2027-01-01", "rate": 161425.1, "units": 1, "rate_per_unit": 161425.1}
+    {"date": "2027-01-01", "rate": 161425.1, "units": 1, "rate_per_unit": 161425.1},
+    {"date": "2027-01-02", "rate": 161425.1, "units": 1, "rate_per_unit": 161425.1},
+    {"date": "2027-01-03", "rate": 161425.1, "units": 1, "rate_per_unit": 161425.1},
+    {"date": "2027-01-04", "rate": 160450.77, "units": 1, "rate_per_unit": 160450.77}
   ]
 }
